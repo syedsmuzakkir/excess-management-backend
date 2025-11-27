@@ -135,3 +135,30 @@ npm run db:migrate
 
 # Start development server
 npm run dev
+
+
+## Running locally (quick start)
+
+1. Copy `.env.example` to `.env` and adjust `DATABASE_URL` if needed.
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Start the app in development (uses nodemon):
+
+```bash
+npm run dev
+```
+
+4. The API base will be available at http://localhost:3000/api/auth
+
+5. To run tests (Jest + Supertest):
+
+```bash
+npm test
+```
+
+Note: Make sure the `excess_management` Postgres database is created and `schema.sql` has been applied before running the server or tests.
